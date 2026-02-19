@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"name": "Item",
+			"path": "../Back-end/Item"
+		},
+		{
+			"name": "websiteprojects",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501,
+		"liveServer.settings.multiRootWorkspaceName": "websiteprojects"
+	}
+}
